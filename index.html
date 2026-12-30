@@ -204,7 +204,7 @@ button{font-family:var(--f);cursor:pointer} button:focus-visible{outline:3px sol
   <div class="card a" style="--d:3;width:760px;background:var(--verde);color:var(--crema)"><div class="num" id="big" style="font-size:100px">5 a 28</div><p class="lbl" id="small" style="font-size:28px">conversaciones estimadas por WhatsApp</p><p class="lbl" id="why">Recomendado: busca personas con intención de consultar.</p></div>
   <ul class="pts a" style="--d:4;margin-top:0;flex:1"><li><b>1</b>Una pieza creada especialmente para la pauta</li><li><b>2</b>Duración: 5 a 7 días, un solo anuncio</li></ul>
  </div>
- <p class="note">Estimación proyectada: se estima generar entre 5.000 y 6.000 impresiones con la inversión  durante 5 a 7 días, mediante la difusión de piezas gráficas y video. Esto permitirá ampliar la visibilidad de los servicios jurídicos y fortalecer la presencia digital de la firma ante potenciales clientes.</p>
+ <p class="note"> </p>
 </section>
 
 <section class="s fin">
@@ -234,7 +234,7 @@ const setX=p=>cmp.style.setProperty('--x',p+'%');
 function sweep(me){touched=false;const t0=performance.now();const f=n=>{if(me!==run||touched)return;const q=Math.min(1,Math.max(0,(n-t0-900)/3200));setX(50+40*Math.sin(q*Math.PI*2));if(q<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 const drag=e=>{const r=cmp.getBoundingClientRect();setX(Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100)))};
 cmp.onpointerdown=e=>{touched=true;cmp.setPointerCapture(e.pointerId);drag(e)};cmp.onpointermove=e=>{if(cmp.hasPointerCapture(e.pointerId))drag(e)};
-const O={m:['5 a 28','conversaciones estimadas por WhatsApp','Recomendado: busca personas con intención de consultar.'],r:['5.500 a 14.000','impresiones estimadas (veces que se muestra)','Da a conocer la firma, pero genera menos contactos directos.']};
+const O={m:['5 a 28','conversaciones estimadas por WhatsApp','Recomendado: busca personas con intención de consultar.'],r:['5.500 a 14.000','impresiones estimadas (veces que se muestra)','Da a conocer la firma, genera mayor visibildad.']};
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('sel',x===b));['big','small','why'].forEach((id,k)=>document.getElementById(id).textContent=O[b.dataset.o][k])});
 document.getElementById('p').onclick=()=>go(i-1);document.getElementById('x').onclick=()=>go(i+1);
 document.getElementById('fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen?.())?.catch(()=>{})};
